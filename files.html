@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=1024, initial-scale=1.0, minimum-scale=0.25, maximum-scale=5.0, user-scalable=yes" />
     <title>新州导航站 · 相关文件</title>
     <link rel="icon" type="image/png" href="https://lem6684.github.io/Xinzhou/favicon.png">
     <style>
@@ -12,14 +12,22 @@
             box-sizing: border-box;
         }
 
+        html {
+            min-width: 1024px;
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+
         body {
             font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            min-width: 1024px;
             min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
             padding: 20px;
             position: relative;
+            overflow-x: auto;
             background-image: url('PICTURE/bj.jpg');
             background-size: cover;
             background-position: center;
@@ -50,14 +58,14 @@
         .card {
             position: relative;
             z-index: 1;
-            max-width: 820px;
-            width: 100%;
+            width: 820px;
+            max-width: none;
             background: rgba(11, 14, 20, 0.85);
             backdrop-filter: blur(20px) saturate(180%);
             -webkit-backdrop-filter: blur(20px) saturate(180%);
             border: 1px solid rgba(255, 215, 0, 0.15);
             border-radius: 48px;
-            padding: 3rem 3rem 2.5rem;
+            padding: 48px 48px 40px;
             box-shadow: 0 40px 100px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 215, 0, 0.04) inset;
             min-height: 300px;
         }
@@ -65,11 +73,11 @@
         /* ===== 返回链接 ===== */
         .back-link {
             display: block;
-            margin-bottom: 1.8rem;
+            margin-bottom: 29px;
         }
         .back-link h2 {
             margin: 0;
-            font-size: 2.2rem;
+            font-size: 35px;
             font-weight: bold;
         }
         .back-link a {
@@ -80,28 +88,28 @@
             text-decoration: none;
         }
 
-        /* ===== 内容样式（整体放大） ===== */
+        /* ===== 内容样式 ===== */
         .content {
             color: #c8d2e6;
-            font-size: 1.15rem;
+            font-size: 18px;
         }
         .content h3 {
             color: #ffd700;
-            font-size: 1.4rem;
+            font-size: 22px;
             font-weight: 700;
-            margin: 1.5rem 0 0.6rem 0;
-            padding-bottom: 0.3rem;
+            margin: 24px 0 10px 0;
+            padding-bottom: 5px;
             border-bottom: 1px solid rgba(255, 215, 0, 0.1);
         }
         .content .item {
-            font-size: 1.05rem;
-            padding: 0.2rem 0;
+            font-size: 17px;
+            padding: 3px 0;
             line-height: 2;
         }
         .content .item .label {
             color: #8892a8;
             display: inline-block;
-            min-width: 5rem;
+            min-width: 80px;
         }
         .content a {
             color: #ffd700;
@@ -120,7 +128,7 @@
 
         /* ===== 可展开胶囊（垂直排列） ===== */
         .capsule {
-            margin: 0.8rem 0 0.3rem 0;
+            margin: 13px 0 5px 0;
             border: 1px solid rgba(255, 215, 0, 0.15);
             border-radius: 40px;
             overflow: hidden;
@@ -131,11 +139,11 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 0.8rem 1.4rem;
+            padding: 13px 22px;
             cursor: pointer;
             color: #ffd700;
             font-weight: 600;
-            font-size: 1.2rem;
+            font-size: 19px;
             transition: background 0.2s;
             user-select: none;
         }
@@ -143,7 +151,7 @@
             background: rgba(255, 215, 0, 0.05);
         }
         .capsule-header .arrow {
-            font-size: 0.8rem;
+            font-size: 13px;
             transition: transform 0.3s ease;
         }
         .capsule-header .arrow.open {
@@ -151,95 +159,28 @@
         }
         .capsule-body {
             display: none;
-            padding: 0.8rem 1.4rem 1.2rem 1.4rem;
+            padding: 13px 22px 19px 22px;
             border-top: 1px solid rgba(255, 215, 0, 0.06);
             color: #c8d2e6;
-            font-size: 1.05rem;
+            font-size: 17px;
             line-height: 2;
         }
         .capsule-body.open {
             display: block;
         }
         .capsule-body .sub-item {
-            padding: 0.2rem 0;
+            padding: 3px 0;
         }
-        /* ===== 胶囊内链接改为点状下划线，与视频链接一致 ===== */
         .capsule-body .sub-item a {
             color: #ffd700;
             text-decoration: none;
             border-bottom: 1px dotted rgba(255, 215, 0, 0.15);
-            font-size: 1rem;
+            font-size: 16px;
             transition: 0.2s;
         }
         .capsule-body .sub-item a:hover {
             color: #ffffff;
             border-bottom-color: #ffd700;
-        }
-
-        /* ===== 响应式 ===== */
-        @media (max-width: 640px) {
-            .card {
-                padding: 2rem 1.4rem;
-                border-radius: 32px;
-                min-height: 200px;
-            }
-            .back-link h2 {
-                font-size: 1.8rem;
-            }
-            .content {
-                font-size: 1rem;
-            }
-            .content h3 {
-                font-size: 1.2rem;
-            }
-            .content .item {
-                font-size: 0.95rem;
-            }
-            .capsule {
-                margin: 0.5rem 0 0.2rem 0;
-            }
-            .capsule-header {
-                font-size: 1rem;
-                padding: 0.6rem 1rem;
-            }
-            .capsule-body {
-                font-size: 0.95rem;
-                padding: 0.6rem 1rem 0.8rem 1rem;
-            }
-            .capsule-body .sub-item a {
-                font-size: 0.9rem;
-            }
-        }
-
-        @media (max-width: 420px) {
-            .card {
-                padding: 1.5rem 1rem;
-                border-radius: 24px;
-                min-height: 150px;
-            }
-            .back-link h2 {
-                font-size: 1.5rem;
-            }
-            .content {
-                font-size: 0.9rem;
-            }
-            .content h3 {
-                font-size: 1.1rem;
-            }
-            .content .item {
-                font-size: 0.85rem;
-            }
-            .capsule-header {
-                font-size: 0.9rem;
-                padding: 0.5rem 0.8rem;
-            }
-            .capsule-body {
-                font-size: 0.85rem;
-                padding: 0.5rem 0.8rem 0.6rem 0.8rem;
-            }
-            .capsule-body .sub-item a {
-                font-size: 0.8rem;
-            }
         }
     </style>
 </head>
