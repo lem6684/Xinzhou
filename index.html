@@ -73,11 +73,11 @@
             text-align: center;
             margin-bottom: 1.2rem;
         }
-        /* 桌面端图标：300px */
+        /* 图标固定 300px，所有设备一致 */
         .header .icon-img {
             display: block;
             margin: 0 auto 0.2rem;
-            width: 300px;             /* 桌面端 */
+            width: 300px;
             height: auto;
             border-radius: 24px;
         }
@@ -172,7 +172,7 @@
             color: #c8d2e6;
         }
 
-        /* ===== 按钮网格 ===== */
+        /* ===== 按钮网格：固定 3 列 ===== */
         .grid {
             display: grid;
             grid-template-columns: 1fr 1fr 1fr;
@@ -358,77 +358,6 @@
         .footer .sep {
             color: #2a3346;
         }
-
-        /* ===== 响应式 ===== */
-        @media (max-width: 640px) {
-            .card {
-                padding: 2rem 1.4rem;
-                border-radius: 32px;
-            }
-            .title {
-                font-size: 2.4rem;
-            }
-            /* 平板端图标：240px（桌面端300px的80%） */
-            .header .icon-img {
-                width: 240px;
-            }
-            .supported span {
-                font-size: 0.65rem;
-                padding: 0.15rem 0.7rem;
-            }
-            .grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 0.6rem;
-            }
-            .btn {
-                font-size: 0.75rem;
-                padding: 0.65rem 0.1rem;
-            }
-            .link-section .item {
-                font-size: 0.82rem;
-                padding-left: 1.4rem;
-                text-indent: -0.9rem;
-                margin-left: 0.3rem;
-            }
-            .link-section .item .label {
-                min-width: 3.2rem;
-            }
-            .drop-menu {
-                position: relative;
-                bottom: 0;
-                margin-top: 0.4rem;
-            }
-        }
-
-        @media (max-width: 420px) {
-            .card {
-                padding: 1.5rem 1rem;
-                border-radius: 24px;
-            }
-            .title {
-                font-size: 1.8rem;
-                letter-spacing: 2px;
-            }
-            /* 手机端图标保持 128px（不变） */
-            .header .icon-img {
-                width: 128px;
-            }
-            .grid {
-                grid-template-columns: 1fr;
-            }
-            .footer {
-                font-size: 0.65rem;
-                gap: 0.2rem 0.6rem;
-            }
-            .link-section .item {
-                font-size: 0.78rem;
-                padding-left: 1.2rem;
-                text-indent: -0.8rem;
-            }
-            .link-section .item .label {
-                min-width: 2.8rem;
-            }
-        }
     </style>
 </head>
 <body>
@@ -442,11 +371,11 @@
                 <span class="gold">新州导航站</span>
             </h1>
             <p class="desc" style="color:#FFFFFF;">
-    <a href="https://www.mcmod.cn/class/2157.html" style="color:#FFFFFF; text-decoration:underline;">我的世界铁路</a> · 轻量化 · 科技
+                <a href="https://www.mcmod.cn/class/2157.html" style="color:#FFFFFF; text-decoration:underline;">我的世界铁路</a> · 轻量化 · 科技
             </p>
-             <div class="version" style="background:#000000; border: 1px solid #ffd700; color:#ffffff; box-shadow: 0 0 20px rgba(0,0,0,0.5);">
-             <a href="https://modrinth.com/modpack/xinzhou/version/26.8-classic" style="color:#ffffff; text-decoration: underline;">26.8-classic 最新正式版</a>
-             </div>
+            <div class="version" style="background:#000000; border: 1px solid #ffd700; color:#ffffff; box-shadow: 0 0 20px rgba(0,0,0,0.5);">
+                <a href="https://modrinth.com/modpack/xinzhou/version/26.8-classic" style="color:#ffffff; text-decoration: underline;">26.8-classic 最新正式版</a>
+            </div>
         </div>
 
         <!-- ===== 支持版本 ===== -->
@@ -456,7 +385,7 @@
             <span class="highlight-ver">Fabric 1.20.1 / 1.21.1 / 1.21.11</span>
             <span class="highlight-ver">NeoForge 1.21.1</span>
         </div>
-      
+
         <!-- ===== 6按钮 ===== -->
         <div class="grid">
 
@@ -471,11 +400,11 @@
             <a href="https://modrinth.com/modpack/xinzhou" class="btn btn-secondary">
                 <span class="ico">🔶</span> Modrinth
             </a>
-            
+
             <a href="https://lem6684.github.io/Xinzhou/files" class="btn btn-secondary">
                 <span class="ico">📑</span> 相关文件
             </a>
-            
+
             <a href="https://lem6684.github.io/Xinzhou/versions" class="btn btn-secondary">
                 <span class="ico">🗺️</span> 存档下载
             </a>
@@ -483,7 +412,7 @@
             <a href="https://modrinth.com/modpack/xinzhou/version/model-26.6" class="btn btn-secondary">
                 <span class="ico">🧩</span> model-版本
             </a>
-            
+
             <a href="https://lem6684.github.io/Xinzhou/feedback" class="btn btn-secondary">
                 <span class="ico">💬</span> 问题反馈
             </a>
@@ -491,6 +420,7 @@
             <a href="https://m.bilibili.com/space/2039828314" class="btn btn-secondary">
                 <span class="ico">📚</span> 建筑教程
             </a>
+
             <div class="dropdown">
                 <button class="btn btn-accent" style="width:100%;border:none;cursor:pointer;">
                     <span class="ico">➕</span> 更新日志 <span class="arrow">▼</span>
@@ -500,7 +430,7 @@
                     <a href="https://lem6684.github.io/Xinzhou/feedback">📝 MC百科-更新日志</a>
                 </div>
             </div>
-            
+
         </div>
 
         <!-- ========================================================= -->
@@ -538,5 +468,8 @@
                 <a href="https://lem6684.github.io/Xinzhou/v1" style="text-decoration:none;color:#88ccff;">往v1旧版</a>
             </h3>
         </div>
+
+    </div>
+
 </body>
 </html>
