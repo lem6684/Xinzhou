@@ -3,6 +3,8 @@
 <head>
     <!-- 字符编码 -->
     <meta charset="UTF-8">
+    <!-- 固定布局宽度，允许手动缩放 -->
+    <meta name="viewport" content="width=1024, initial-scale=1.0, minimum-scale=0.25, maximum-scale=5.0, user-scalable=yes">
     <!-- 页面标题 -->
     <title>新州导航站v1旧版-整合包、地图、城市-官方资源网站导航</title>
     <!-- 网站图标 -->
@@ -16,11 +18,19 @@
     <!-- 全局样式 -->
     <link rel="canonical" href="https://lem6684.github.io/Xinzhou/v1">
     <style>
-        /* 页面主体样式：白色文字、固定背景图 */
+        html {
+            min-width: 1024px;
+            overflow-x: auto;
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+
+        /* 页面主体样式：固定宽度、白色文字、固定背景图 */
         body {
             font-family: Arial, sans-serif;
             line-height: 1.5;
-            margin: 20px;
+            width: 984px;
+            margin: 20px auto;
             color: white;
             background-image: url('PICTURE/bj.jpg');
             background-size: cover;
@@ -31,12 +41,12 @@
         /* 一级标题：超大号 */
         h1 {
             font-size: 4em;
-            margin: 0 0 0.2em 0;   
+            margin: 0 0 0.2em 0;
             font-weight: bold;
         }
         /* 二级标题 */
         h2 {
-            margin: 0.8em 0 0.2em 0; 
+            margin: 0.8em 0 0.2em 0;
         }
         /* 三级标题 */
         h3 {
@@ -64,7 +74,7 @@
             font-size: 1.2em;
             font-weight: bold;
             color: #ffaa00;
-            text-decoration: underline;   /* 改为有下划线 */
+            text-decoration: underline;
         }
         /* v2版悬停：变亮 */
         .v2-link:hover {
@@ -87,7 +97,7 @@
 
         <h2>新州城市建设模组：</h2>
         &emsp;&emsp;Github：<a href="https://github.com/lem6684/XZCC/releases">https://github.com/lem6684/XZCC/releases</a>
-        
+
         <h2>相关文件：</h2>
         <h3>见<a href="https://lem6684.github.io/Xinzhou/files">https://lem6684.github.io/Xinzhou/files</a></h3>
         <h3>PDF文件：</h3>
