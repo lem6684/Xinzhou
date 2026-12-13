@@ -4,27 +4,44 @@
 
   <url>
        <loc>https://lem6684.github.io/Xinzhou/</loc>
-       <lastmod>2026-12-12T15:09:56+00:00</lastmod>
-       <priority>1.0000</priority>
-  </url>
-  <url>
-       <loc>https://lem6684.github.io/Xinzhou/files</loc>
-       <lastmod>2026-12-12T15:09:56+00:00</lastmod>
-       <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://lem6684.github.io/Xinzhou/versions</loc>
-       <lastmod>2026-12-12T15:09:56+00:00</lastmod>
-       <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://lem6684.github.io/Xinzhou/feedback</loc>
-       <lastmod>2026-12-12T15:09:56+00:00</lastmod>
-       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://lem6684.github.io/Xinzhou/files</loc>
+  </url>
+  <url>
+       <loc>https://lem6684.github.io/Xinzhou/cityxz.html</loc>
+  </url>
+  <url>
+       <loc>https://lem6684.github.io/Xinzhou/cityjb.html</loc>
+  </url>
+  <url>
+       <loc>https://lem6684.github.io/Xinzhou/cityjhzx.html</loc>
+  </url>
+  <url>
+       <loc>https://lem6684.github.io/Xinzhou/cityyy.html</loc>
   </url>
   <url>
        <loc>https://lem6684.github.io/Xinzhou/v1</loc>
-       <lastmod>2026-12-12T15:09:56+00:00</lastmod>
-       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://lem6684.github.io/Xinzhou/v2</loc>
+  </url>
+  <url>
+       <loc>https://lem6684.github.io/Xinzhou/modsxz.html</loc>
+  </url>
+  <url>
+       <loc>https://lem6684.github.io/Xinzhou/modsjb.html</loc>
+  </url>
+  <url>
+       <loc>https://lem6684.github.io/Xinzhou/modsjhzx.html</loc>
+  </url>
+  <url>
+       <loc>https://lem6684.github.io/Xinzhou/modsyy.html</loc>
   </url>
 </urlset>
