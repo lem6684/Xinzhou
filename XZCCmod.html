@@ -1,8 +1,8 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
     <title>新州导航站 · 新州城市建设模组</title>
     <link rel="icon" type="image/png" href="https://lem6684.github.io/Xinzhou/favicon.png">
     <meta name="description" content="新州城市建设模组相关内容的子网站站，集合了新州城市建设模组在现实中所有相关网站，提供模组下载方式。" />
@@ -42,6 +42,7 @@
             top: 0;
             left: 0;
             width: 100%;
+            min-width: 1080px;
             height: 70px;
             background: #0b0e14;
             border-bottom: 4px solid #ffd700;
@@ -207,8 +208,8 @@
         .main-content {
             position: relative;
             z-index: 1;
-            max-width: 900px;
-            width: 100%;
+            width: 1080px;
+            max-width: 100%;
             margin: 0 auto;
             padding: 2rem 20px;
             flex: 1;
@@ -465,6 +466,7 @@
             position: relative;
             z-index: 10;
             width: 100%;
+            min-width: 1080px;
             background: #0b0e14;
             border-top: 4px solid #ffd700;
             padding: 3rem 4%;
@@ -503,154 +505,6 @@
             color: #404658;
             text-align: center;
             line-height: 1.4;
-        }
-
-        @media (max-width: 900px) {
-            body {
-                padding-top: 0;
-            }
-
-            .top-nav {
-                position: sticky;
-                height: auto;
-                min-height: 70px;
-                flex-direction: column;
-                justify-content: center;
-                padding: 10px 2%;
-                gap: 10px;
-            }
-
-            .nav-brand .brand-text {
-                font-size: 1.2rem;
-            }
-
-            .nav-links {
-                justify-content: center;
-                width: 100%;
-                display: grid;
-                grid-template-columns: repeat(3, 1fr);
-                gap: 8px;
-            }
-
-            .nav-links .btn,
-            .nav-links .dropdown-wrapper {
-                max-width: none;
-                padding: 0.4rem 0.2rem;
-                font-size: 0.65rem;
-                width: 100%;
-            }
-
-            .dropdown-wrapper {
-                grid-column: 1 / -1;
-                width: 100%;
-            }
-
-            .dropdown-menu {
-                position: static;
-                display: none;
-                width: 100%;
-                margin-top: 8px;
-                box-shadow: none;
-                flex-wrap: wrap;
-                flex-direction: row;
-            }
-
-            .dropdown-wrapper.active .dropdown-menu {
-                display: flex;
-            }
-
-            .dropdown-menu .btn {
-                flex: 1;
-                justify-content: center;
-            }
-
-            .main-content {
-                padding: 1.5rem 10px;
-            }
-
-            .banner-container {
-                height: 200px;
-                border-width: 2px;
-                box-shadow: 4px 4px 0 #000;
-            }
-
-            .slide-info {
-                padding: 20px 10px 10px 10px;
-            }
-
-            .slide-title {
-                font-size: 1.1rem;
-            }
-
-            .slide-subtitle {
-                font-size: 0.7rem;
-            }
-
-            .unified-info-box {
-                padding: 1.5rem 1rem;
-                gap: 2rem;
-            }
-
-            .info-block h1 {
-                font-size: 1.8rem;
-            }
-
-            .info-block h2 {
-                font-size: 1.2rem;
-            }
-
-            .info-block p {
-                font-size: 0.85rem;
-            }
-
-            .info-image {
-                border-width: 2px;
-                box-shadow: 4px 4px 0 #000;
-            }
-
-            .info-actions {
-                justify-content: center;
-                flex-wrap: wrap;
-                gap: 0.5rem;
-            }
-
-            .info-actions .btn {
-                flex: 1;
-                min-width: 120px;
-            }
-
-            .link-section {
-                padding: 1.5rem 1rem;
-            }
-
-            .link-section .item {
-                font-size: 0.82rem;
-                padding-left: 1.4rem;
-                text-indent: -0.9rem;
-                margin-left: 0.3rem;
-            }
-
-            .link-section .item .label {
-                min-width: 3.2rem;
-            }
-
-            .back-to-top {
-                right: 10px;
-                width: 48px;
-                height: 48px;
-                font-size: 0.65rem;
-            }
-
-            .bottom-nav {
-                padding: 2rem 2%;
-                gap: 1rem;
-            }
-        }
-
-        @media (max-width: 380px) {
-            .nav-links {
-                grid-template-columns: repeat(2, 1fr);
-            }
         }
     </style>
 </head>
@@ -782,32 +636,26 @@
 
         dropdownWrappers.forEach(wrapper => {
             wrapper.addEventListener('mouseenter', () => {
-                if (window.innerWidth > 900) { 
-                    clearTimeout(closeTimeout);
-                    dropdownWrappers.forEach(w => w.classList.remove('active'));
-                    wrapper.classList.add('active');
-                }
+                clearTimeout(closeTimeout);
+                dropdownWrappers.forEach(w => w.classList.remove('active'));
+                wrapper.classList.add('active');
             });
 
             wrapper.addEventListener('mouseleave', () => {
-                if (window.innerWidth > 900) {
-                    closeTimeout = setTimeout(() => {
-                        wrapper.classList.remove('active');
-                    }, 500);
-                }
+                closeTimeout = setTimeout(() => {
+                    wrapper.classList.remove('active');
+                }, 500);
             });
 
             const btn = wrapper.querySelector('.btn');
             btn.addEventListener('click', function(e) {
-                if (window.innerWidth <= 900) {
-                    e.preventDefault();
-                    dropdownWrappers.forEach(otherWrapper => {
-                        if (otherWrapper !== wrapper) {
-                            otherWrapper.classList.remove('active');
-                        }
-                    });
-                    wrapper.classList.toggle('active');
-                }
+                e.preventDefault();
+                dropdownWrappers.forEach(otherWrapper => {
+                    if (otherWrapper !== wrapper) {
+                        otherWrapper.classList.remove('active');
+                    }
+                });
+                wrapper.classList.toggle('active');
             });
         });
     </script>
