@@ -519,6 +519,29 @@
             line-height: 1.4;
         }
     </style>
+
+    <script>
+        (function () {
+            var DESIGN_WIDTH = 1080;
+
+            function fitPage() {
+                var viewportWidth = document.documentElement.clientWidth;
+                var scale = viewportWidth / DESIGN_WIDTH;
+
+                if (scale > 1) {
+                    scale = 1;
+                }
+
+                document.body.style.zoom = scale;
+            }
+
+            fitPage();
+            window.addEventListener('resize', fitPage);
+            window.addEventListener('orientationchange', function () {
+                setTimeout(fitPage, 100);
+            });
+        })();
+    </script>
 </head>
 <body>
 
